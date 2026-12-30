@@ -1,0 +1,60 @@
+{
+  "day": "2026-12-30",
+  "mode": "collect",
+  "fetched_at": "2026-12-30T03:31:08.464689+00:00",
+  "errors": [],
+  "candidate_count": 24,
+  "records": [
+    {
+      "candidate": {
+        "id": "8902d228965900a40669",
+        "kind": "release",
+        "repo": "langchain-ai/langgraph",
+        "title": "langgraph-checkpoint-postgres==3.3.1",
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+        "published": "2026-12-29T05:17:54Z",
+        "tag": "checkpointpostgres==3.3.1",
+        "prerelease": false,
+        "text": "Changes since checkpointpostgres==3.3.0\n\n* release(checkpoint-postgres): 3.3.1 (#10353)\n* feat(checkpoint-postgres): prune threads that use a DeltaChannel (#10351)\n* release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290)\n* release(checkpoint): 4.4.1 (#10207)\n* release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136)\n* chore(checkpoint-postgres): bump httpx2 from 2.3.0 to 2.12.0 in /libs/checkpoint-postgres (#10143)\n* chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks (#10116)",
+        "score": 11
+      },
+      "evidence": [
+        {
+          "id": "S1",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+          "kind": "release",
+          "title": "langgraph-checkpoint-postgres==3.3.1",
+          "published": "2026-12-29T05:17:54Z",
+          "text": "Changes since checkpointpostgres==3.3.0\n\n* release(checkpoint-postgres): 3.3.1 (#10353)\n* feat(checkpoint-postgres): prune threads that use a DeltaChannel (#10351)\n* release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290)\n* release(checkpoint): 4.4.1 (#10207)\n* release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136)\n* chore(checkpoint-postgres): bump httpx2 from 2.3.0 to 2.12.0 in /libs/checkpoint-postgres (#10143)\n* chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks (#10116)"
+        }
+      ],
+      "warnings": [],
+      "analysis": null,
+      "usage": {}
+    },
+    {
+      "candidate": {
+        "id": "849a78325e3648383401",
+        "kind": "paper",
+        "title": "RoSTA-0.1: Embodying an AI Agent in a Surgical Robot -- Needle Driving in Simulated Suturing Without Task Training",
+        "url": "http://arxiv.org/abs/2612.46256v1",
+        "published": "2026-12-29T09:09:51Z",
+        "text": "Can a general-purpose AI agent, given a surgical robot as its body, take the role of the surgeon without being trained to suture? We gave a multimodal model with frozen weights the controls of a surgical console and command of both arms of a simulated surgical robot, and tested whether it can perform the central part of suturing by itself: a complete needle pass, from picking up the needle through both wound lips to extraction. The agent, RoSTA-0.1 (Robotic Surgical Task Agent), looks at stereo endoscope pictures, measures by pointing and writes its own trajectories as mathematics: the six-degree-of-freedom motion and jaw opening of both instruments as continuous functions of time. To pierce tissue, it turns the needle about the centre of the circle fitted to its own marks. The agent is not told where the needle or the tissue is and calls no trained skill. It receives written instructions with rules from development and a worked example in numbers; safety checks can refuse a motion. The simulator, with two da Vinci Research Kit arms, was built from endoscope video and instrument-sensor recordings of human suturing on a phantom. During development, lessons from failures were written into the instructions, tools and checks. Of four versions of this written experience run on the same three new scenes, the earliest completed all twelve steps on none and the two latest on all three, but only one of the twelve runs was clean. In the evaluation, with scenes, budget and scoring fixed beforehand, on 12 other new scenes, one attempt each, RoSTA-0.1 completed all twelve steps on 9 and a clean pass, without any safety violation, on 6 (50%; exact 95% interval 21--79%). The other runs exceeded limits on thread or steel contact, lost or misread the needle, or held it at too large an angle. The study covers one model and one rule-based simulator and does not show performance on a physical robot.",
+        "score": 3
+      },
+      "evidence": [
+        {
+          "id": "S1",
+          "url": "http://arxiv.org/abs/2612.46256v1",
+          "kind": "paper",
+          "title": "RoSTA-0.1: Embodying an AI Agent in a Surgical Robot -- Needle Driving in Simulated Suturing Without Task Training",
+          "published": "2026-12-29T09:09:51Z",
+          "text": "Can a general-purpose AI agent, given a surgical robot as its body, take the role of the surgeon without being trained to suture? We gave a multimodal model with frozen weights the controls of a surgical console and command of both arms of a simulated surgical robot, and tested whether it can perform the central part of suturing by itself: a complete needle pass, from picking up the needle through both wound lips to extraction. The agent, RoSTA-0.1 (Robotic Surgical Task Agent), looks at stereo endoscope pictures, measures by pointing and writes its own trajectories as mathematics: the six-degree-of-freedom motion and jaw opening of both instruments as continuous functions of time. To pierce tissue, it turns the needle about the centre of the circle fitted to its own marks. The agent is not told where the needle or the tissue is and calls no trained skill. It receives written instructions with rules from development and a worked example in numbers; safety checks can refuse a motion. The simulator, with two da Vinci Research Kit arms, was built from endoscope video and instrument-sensor recordings of human suturing on a phantom. During development, lessons from failures were written into the instructions, tools and checks. Of four versions of this written experience run on the same three new scenes, the earliest completed all twelve steps on none and the two latest on all three, but only one of the twelve runs was clean. In the evaluation, with scenes, budget and scoring fixed beforehand, on 12 other new scenes, one attempt each, RoSTA-0.1 completed all twelve steps on 9 and a clean pass, without any safety violation, on 6 (50%; exact 95% interval 21--79%). The other runs exceeded limits on thread or steel contact, lost or misread the needle, or held it at too large an angle. The study covers one model and one rule-based simulator and does not show performance on a physical robot."
+        }
+      ],
+      "warnings": [],
+      "analysis": null,
+      "usage": {}
+    }
+  ]
+}
