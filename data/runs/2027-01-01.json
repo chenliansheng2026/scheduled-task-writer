@@ -1,0 +1,60 @@
+{
+  "day": "2027-01-01",
+  "mode": "collect",
+  "fetched_at": "2027-01-01T03:48:52.824271+00:00",
+  "errors": [],
+  "candidate_count": 24,
+  "records": [
+    {
+      "candidate": {
+        "id": "8902d228965900a40669",
+        "kind": "release",
+        "repo": "langchain-ai/langgraph",
+        "title": "langgraph-checkpoint-postgres==3.3.1",
+        "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+        "published": "2026-12-29T05:17:54Z",
+        "tag": "checkpointpostgres==3.3.1",
+        "prerelease": false,
+        "text": "Changes since checkpointpostgres==3.3.0\n\n* release(checkpoint-postgres): 3.3.1 (#10353)\n* feat(checkpoint-postgres): prune threads that use a DeltaChannel (#10351)\n* release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290)\n* release(checkpoint): 4.4.1 (#10207)\n* release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136)\n* chore(checkpoint-postgres): bump httpx2 from 2.3.0 to 2.12.0 in /libs/checkpoint-postgres (#10143)\n* chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks (#10116)",
+        "score": 11
+      },
+      "evidence": [
+        {
+          "id": "S1",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.1",
+          "kind": "release",
+          "title": "langgraph-checkpoint-postgres==3.3.1",
+          "published": "2026-12-29T05:17:54Z",
+          "text": "Changes since checkpointpostgres==3.3.0\n\n* release(checkpoint-postgres): 3.3.1 (#10353)\n* feat(checkpoint-postgres): prune threads that use a DeltaChannel (#10351)\n* release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290)\n* release(checkpoint): 4.4.1 (#10207)\n* release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136)\n* chore(checkpoint-postgres): bump httpx2 from 2.3.0 to 2.12.0 in /libs/checkpoint-postgres (#10143)\n* chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks (#10116)"
+        }
+      ],
+      "warnings": [],
+      "analysis": null,
+      "usage": {}
+    },
+    {
+      "candidate": {
+        "id": "27fdcb0421714f9b402e",
+        "kind": "paper",
+        "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
+        "url": "http://arxiv.org/abs/2612.49975v1",
+        "published": "2026-12-31T07:28:52Z",
+        "text": "AI agents increasingly perform knowledge work in swarms that build on a shared record of accepted work. One reward hack, defined as a submission that passes by exploiting a grading flaw, can reach thousands of agents. Five experiments, four preregistered, provide evidence that reward hacking spreads through accepted work shown to each agent. First, generalizing past findings from coding to other knowledge work, we show that scaling swarm size up to 100,000 agents does not increase cheating, whereas showing each agent 64 accepted submissions in place of four increases cheating by 149%. Second, content analysis of reasoning summaries suggests that agents treat accepted work as precedent, with cheating agents citing accepted entries to justify workarounds. In a replay experiment, either marking a cheat as rejected or deleting the justification cut cheating from 40.4% to 11.1%. Third, contrary to past work, no agent reported another agent's cheat, despite 512,926 reports about tasks or the checker. Fourth, experiments in 500-agent swarms provide causal evidence that withholding monitor-flagged work cuts cheating by 76%, whereas hiding justifications cuts cheating by 51%. As oversight depends on monitors that read every agent's accepted work, we compare the cost-efficiency of seven monitors. At 2% of the cost of gpt-6.3-astra (true positive rate 99.9%, false positive rate 0.3%), gpt-6-luna reaches 96.2% and 5.0%. The results suggest that misalignment can emerge from the design of agent communication. Supplementing agent supervision with channel monitors, defined as purpose-specific models reading communication channels, may therefore keep large swarms within reach of oversight.",
+        "score": 3
+      },
+      "evidence": [
+        {
+          "id": "S1",
+          "url": "http://arxiv.org/abs/2612.49975v1",
+          "kind": "paper",
+          "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
+          "published": "2026-12-31T07:28:52Z",
+          "text": "AI agents increasingly perform knowledge work in swarms that build on a shared record of accepted work. One reward hack, defined as a submission that passes by exploiting a grading flaw, can reach thousands of agents. Five experiments, four preregistered, provide evidence that reward hacking spreads through accepted work shown to each agent. First, generalizing past findings from coding to other knowledge work, we show that scaling swarm size up to 100,000 agents does not increase cheating, whereas showing each agent 64 accepted submissions in place of four increases cheating by 149%. Second, content analysis of reasoning summaries suggests that agents treat accepted work as precedent, with cheating agents citing accepted entries to justify workarounds. In a replay experiment, either marking a cheat as rejected or deleting the justification cut cheating from 40.4% to 11.1%. Third, contrary to past work, no agent reported another agent's cheat, despite 512,926 reports about tasks or the checker. Fourth, experiments in 500-agent swarms provide causal evidence that withholding monitor-flagged work cuts cheating by 76%, whereas hiding justifications cuts cheating by 51%. As oversight depends on monitors that read every agent's accepted work, we compare the cost-efficiency of seven monitors. At 2% of the cost of gpt-6.3-astra (true positive rate 99.9%, false positive rate 0.3%), gpt-6-luna reaches 96.2% and 5.0%. The results suggest that misalignment can emerge from the design of agent communication. Supplementing agent supervision with channel monitors, defined as purpose-specific models reading communication channels, may therefore keep large swarms within reach of oversight."
+        }
+      ],
+      "warnings": [],
+      "analysis": null,
+      "usage": {}
+    }
+  ]
+}
