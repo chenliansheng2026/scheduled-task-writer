@@ -1,0 +1,57 @@
+{
+  "day": "2027-01-02",
+  "mode": "collect",
+  "fetched_at": "2027-01-02T03:29:51.418825+00:00",
+  "errors": [],
+  "candidate_count": 24,
+  "records": [
+    {
+      "candidate": {
+        "id": "9134c4cc2aa4ff81c3d9",
+        "kind": "paper",
+        "title": "Cross-solver multibody modelling and verification with language-model agents",
+        "url": "http://arxiv.org/abs/2612.51172v1",
+        "published": "2026-12-31T18:55:31Z",
+        "text": "Multibody dynamics models are routinely exchanged across maximal-coordinate differential-algebraic engines, minimal-coordinate recursive formulations, and symbolic network tools whose reference frames, inertia conventions, and constraint representations differ substantially. When language-model agents write or convert solver inputs directly from memory, they often introduce syntax errors, convention mismatches, and unverified dynamics. Existing neutral formats provide neither machine-checkable approximation assumptions nor agent lookup guidance, whereas recent multibody language-model studies focus on single-solver code generation. This article presents a cross-solver multibody domain skill organizing modelling, translation, and verification into a closed four-stage workflow. Rather than emitting solver-specific files directly, the agent queries a read-only semantic catalogue, authors a solver-neutral rigid-body model checked for initial kinematic closure, projects it forward under explicit realization contracts and refusal boundaries, and verifies centre-of-mass positions and spatial orientations. The conversion layer achieves sub-micrometre median agreement on exact-contract elementary laws and meets position, orientation, and archival energy criteria across multibody assemblies and IFToMM benchmarks spanning five solvers. Agent evaluations combining component removals, an open-weight sweep, and failure analyses confirm the value of catalogue and workflow guidance while identifying multi-step tool execution and spatial assembly as the main open-weight bottlenecks.",
+        "score": 3
+      },
+      "evidence": [
+        {
+          "id": "S1",
+          "url": "http://arxiv.org/abs/2612.51172v1",
+          "kind": "paper",
+          "title": "Cross-solver multibody modelling and verification with language-model agents",
+          "published": "2026-12-31T18:55:31Z",
+          "text": "Multibody dynamics models are routinely exchanged across maximal-coordinate differential-algebraic engines, minimal-coordinate recursive formulations, and symbolic network tools whose reference frames, inertia conventions, and constraint representations differ substantially. When language-model agents write or convert solver inputs directly from memory, they often introduce syntax errors, convention mismatches, and unverified dynamics. Existing neutral formats provide neither machine-checkable approximation assumptions nor agent lookup guidance, whereas recent multibody language-model studies focus on single-solver code generation. This article presents a cross-solver multibody domain skill organizing modelling, translation, and verification into a closed four-stage workflow. Rather than emitting solver-specific files directly, the agent queries a read-only semantic catalogue, authors a solver-neutral rigid-body model checked for initial kinematic closure, projects it forward under explicit realization contracts and refusal boundaries, and verifies centre-of-mass positions and spatial orientations. The conversion layer achieves sub-micrometre median agreement on exact-contract elementary laws and meets position, orientation, and archival energy criteria across multibody assemblies and IFToMM benchmarks spanning five solvers. Agent evaluations combining component removals, an open-weight sweep, and failure analyses confirm the value of catalogue and workflow guidance while identifying multi-step tool execution and spatial assembly as the main open-weight bottlenecks."
+        }
+      ],
+      "warnings": [],
+      "analysis": null,
+      "usage": {}
+    },
+    {
+      "candidate": {
+        "id": "5395a86ca7e65fdb6e19",
+        "kind": "paper",
+        "title": "On-the-go Personalization in Low-Vision AR Headsets with AI Agents",
+        "url": "http://arxiv.org/abs/2612.50993v1",
+        "published": "2026-12-31T17:50:20Z",
+        "text": "Augmented reality (AR) headsets have emerged as assistive tools for people with low vision (PLV) by rendering visual enhancements on their surroundings. We posit that dynamic personalization is essential to truly harness their effectiveness. A person's assistive needs change across environments, and current systems do not automatically adapt their visual enhancements on the fly, with users resorting to cumbersome manual tuning. Further, the processing power of headsets varies, and the computational budget depends strongly on the user's current needs, the hardware, and the battery level. Existing work does not optimize the enhancement applied across these system constraints. Finally, several excellent situation-specific tools, such as kitchen aids, have been developed, but to benefit from them, users must know that each tool exists, install it as a separate application, and switch to it whenever the situation comes up. To remedy this, we present ModuLens, a framework that uses a large language model (LLM) agent to select and configure enhancements for each environment. The framework uses a fast loop for latency-critical functions such as collision detection and a slow loop for heavier modules such as optical character recognition. Each enhancement is represented as a \"module\" with metadata describing its parameters, latency, and requirements. Further, situation-specific tools can be implemented as a \"module\" in this framework, and the agent can invoke them whenever the user faces the corresponding situation. In a simulation with ten patients and everyday first-person video, presets fitted to each patient cut the time that the view was unusable from 49% to 26%, and switching presets with the situation cut it to 23%. These presets were found by trying candidates in the simulator. Plans written directly by a small LLM left 42% unusable, more than simple hand-written rules did (36%).",
+        "score": 3
+      },
+      "evidence": [
+        {
+          "id": "S1",
+          "url": "http://arxiv.org/abs/2612.50993v1",
+          "kind": "paper",
+          "title": "On-the-go Personalization in Low-Vision AR Headsets with AI Agents",
+          "published": "2026-12-31T17:50:20Z",
+          "text": "Augmented reality (AR) headsets have emerged as assistive tools for people with low vision (PLV) by rendering visual enhancements on their surroundings. We posit that dynamic personalization is essential to truly harness their effectiveness. A person's assistive needs change across environments, and current systems do not automatically adapt their visual enhancements on the fly, with users resorting to cumbersome manual tuning. Further, the processing power of headsets varies, and the computational budget depends strongly on the user's current needs, the hardware, and the battery level. Existing work does not optimize the enhancement applied across these system constraints. Finally, several excellent situation-specific tools, such as kitchen aids, have been developed, but to benefit from them, users must know that each tool exists, install it as a separate application, and switch to it whenever the situation comes up. To remedy this, we present ModuLens, a framework that uses a large language model (LLM) agent to select and configure enhancements for each environment. The framework uses a fast loop for latency-critical functions such as collision detection and a slow loop for heavier modules such as optical character recognition. Each enhancement is represented as a \"module\" with metadata describing its parameters, latency, and requirements. Further, situation-specific tools can be implemented as a \"module\" in this framework, and the agent can invoke them whenever the user faces the corresponding situation. In a simulation with ten patients and everyday first-person video, presets fitted to each patient cut the time that the view was unusable from 49% to 26%, and switching presets with the situation cut it to 23%. These presets were found by trying candidates in the simulator. Plans written directly by a small LLM left 42% unusable, more than simple hand-written rules did (36%)."
+        }
+      ],
+      "warnings": [],
+      "analysis": null,
+      "usage": {}
+    }
+  ]
+}
